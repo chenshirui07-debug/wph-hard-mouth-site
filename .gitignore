@@ -1,0 +1,9 @@
+# Local preview logs
+preview-server*.log
+*.tmp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>王品涵嘴真硬</title>
+  <meta name="description" content="王品涵嘴真硬，未来科技风单页网站。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="scan-overlay" id="scanOverlay" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="grid-layer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="主导航">
+      <a class="brand" href="#home" aria-label="WPH 嘴硬 首页">
+        <span class="brand-mark">WPH</span>
+        <span>嘴硬</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开导航" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">主页</a>
+        <a href="#archive">档案</a>
+        <a href="#energy">基础面板</a>
+        <a href="#unlock">解除封印</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">WPH 嘴硬 / VILLAIN SIMULATION</p>
+        <h1>王品涵嘴真硬</h1>
+        <p class="hero-status" id="heroStatus">正在检测目标的神秘能量波动……</p>
+        <div class="hero-actions">
+          <button class="glass-button primary" id="scanButton">
+            <span>开始扫描</span>
+          </button>
+          <a class="glass-button ghost" href="#archive">
+            <span>查看档案</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="core-stage reveal" data-tilt>
+        <div class="core-rings" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="energy-core" aria-label="3D 发光核心球体">
+          <div class="core-glass"></div>
+          <div class="core-light"></div>
+        </div>
+        <div class="core-readout">
+          <span>ENERGY CORE</span>
+          <strong id="coreValue">72%</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel-section" id="energy">
+      <div class="section-heading reveal">
+        <p class="eyebrow">BASIC VALUE PANEL</p>
+        <h2>基础面板数值面板</h2>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card reveal" data-tilt>
+          <div class="card-topline">
+            <h3>嘴硬指数</h3>
+            <span>98%</span>
+          </div>
+          <div class="progress" style="--value: 98%;">
+            <span></span>
+          </div>
+          <p>系统提示：检测到“我没事”的高频振荡。</p>
+        </article>
+
+        <article class="stat-card reveal" data-tilt>
+          <div class="card-topline">
+            <h3>神秘程度</h3>
+            <span>87%</span>
+          </div>
+          <div class="progress" style="--value: 87%;">
+            <span></span>
+          </div>
+          <p>状态说明：突然安静时，背景音乐自动降调。</p>
+        </article>
+
+        <article class="stat-card reveal" data-tilt>
+          <div class="card-topline">
+            <h3>搞笑能量</h3>
+            <span>100%</span>
+          </div>
+          <div class="progress" style="--value: 100%;">
+            <span></span>
+          </div>
+          <p>实验记录：一句话能让会议气氛开始跑偏。</p>
+        </article>
+
+        <article class="stat-card reveal" data-tilt>
+          <div class="card-topline">
+            <h3>骂人招数</h3>
+            <span>91%</span>
+          </div>
+          <div class="progress" style="--value: 91%;">
+            <span></span>
+          </div>
+          <p>招式记录：先沉默两秒，再来一句“你这逻辑真有想法”。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section archive-section" id="archive">
+      <div class="section-heading reveal">
+        <p class="eyebrow">VIRTUAL PROFILE</p>
+        <h2>嘴硬档案</h2>
+      </div>
+
+      <div class="archive-grid">
+        <article class="archive-card reveal" data-tilt>
+          <span class="archive-tag">CODE</span>
+          <h3>代号：WPH-001</h3>
+          <p>虚构实验样本，常在关键时刻露出“我早就知道”的表情。</p>
+        </article>
+
+        <article class="archive-card reveal" data-tilt>
+          <span class="archive-tag">SKILL</span>
+          <h3>技能</h3>
+          <p>嘴硬、装淡定、突然沉默、把普通事件讲出悬疑质感。</p>
+        </article>
+
+        <article class="archive-card reveal" data-tilt>
+          <span class="archive-tag">WEAKNESS</span>
+          <h3>弱点</h3>
+          <p>被当场拆穿后，会触发三秒加载动画和战术性转移话题。</p>
+        </article>
+
+        <article class="archive-card reveal" data-tilt>
+          <span class="archive-tag">LEVEL</span>
+          <h3>危险等级：嘴硬级</h3>
+          <p>系统记录显示：嘴硬能量稳定偏高，仍在持续观测中。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section unlock-section" id="unlock">
+      <div class="unlock-panel reveal" data-tilt>
+        <p class="eyebrow">FINAL PROTOCOL</p>
+        <h2>已封印在1409左3</h2>
+        <p>所有检测参数已进入高压同步。准备启动解除流程。</p>
+        <button class="glass-button massive" id="unlockButton">
+          <span>解除封印</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-line" aria-hidden="true"></div>
+    <p>© 2026 WPH 嘴硬 | 嘴硬能量监测中</p>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+      <div class="modal-icon" aria-hidden="true"></div>
+      <h2 id="modalTitle">封印解除失败</h2>
+      <p>系统检测到目标嘴硬值过高，请稍后再试。</p>
+      <button class="glass-button primary" id="modalConfirm">
+        <span>收到</span>
+      </button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
